@@ -1,0 +1,14 @@
+E:\cinemaeuacho\cinemaeuacho\bin\Debug\net8.0\cinemaeuacho.exe
+E:\cinemaeuacho\cinemaeuacho\bin\Debug\net8.0\cinemaeuacho.deps.json
+E:\cinemaeuacho\cinemaeuacho\bin\Debug\net8.0\cinemaeuacho.runtimeconfig.json
+E:\cinemaeuacho\cinemaeuacho\bin\Debug\net8.0\cinemaeuacho.dll
+E:\cinemaeuacho\cinemaeuacho\bin\Debug\net8.0\cinemaeuacho.pdb
+E:\cinemaeuacho\cinemaeuacho\obj\Debug\net8.0\cinemaeuacho.GeneratedMSBuildEditorConfig.editorconfig
+E:\cinemaeuacho\cinemaeuacho\obj\Debug\net8.0\cinemaeuacho.AssemblyInfoInputs.cache
+E:\cinemaeuacho\cinemaeuacho\obj\Debug\net8.0\cinemaeuacho.AssemblyInfo.cs
+E:\cinemaeuacho\cinemaeuacho\obj\Debug\net8.0\cinemaeuacho.csproj.CoreCompileInputs.cache
+E:\cinemaeuacho\cinemaeuacho\obj\Debug\net8.0\cinemaeuacho.dll
+E:\cinemaeuacho\cinemaeuacho\obj\Debug\net8.0\refint\cinemaeuacho.dll
+E:\cinemaeuacho\cinemaeuacho\obj\Debug\net8.0\cinemaeuacho.pdb
+E:\cinemaeuacho\cinemaeuacho\obj\Debug\net8.0\cinemaeuacho.genruntimeconfig.cache
+E:\cinemaeuacho\cinemaeuacho\obj\Debug\net8.0\ref\cinemaeuacho.dll

@@ -1,0 +1,16 @@
+cliente:
+
+nome
+email
+cpf 
+dataNascimento
+senha
+
+ingressos:
+
+nomefilme 
+descrição
+preço 
+horário
+local 
+indicação
